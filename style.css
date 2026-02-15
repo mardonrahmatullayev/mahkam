@@ -1,0 +1,29 @@
+body {
+    background-color: red; /* Orqa fonni qizil rangga o'zgartirish */
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.social-icons img {
+    width: 200px; /* Rasmning kengligini 200px qilish */
+    height: 200px; /* Rasmning balandligini 200px qilish */
+    object-fit: cover; /* Rasmni to'g'ri ko'rsatish uchun */
+    border-radius: 50%; /* Rasmni doira shaklida qilish uchun */
+}
+
+.image-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Har bir qatorda 2 ta rasm */
+    gap: 20px; /* Rasm orasidagi masofa */
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    margin-top: 100px; /* Konteynerni yanada pastroqqa tushirish uchun */
+}
